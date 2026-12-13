@@ -1,0 +1,7 @@
+$ python3 -I check.py submission    # submission/bracket.json
+{"valid": true, "level": "A", "milestone": "L3", "score": 1e-27, "objective": 1e-27, "improves_record": true, "message": "Certified interval for the first Dirac threshold crossing."}
+
+$ python3 -I check.py baseline      # published record bracket {"lower":"1.2955","upper":"1.2965"}
+{"valid": true, "level": "A", "milestone": "L2", "score": 0.001, "objective": 0.001, "improves_record": false, "message": "Certified interval for the first Dirac threshold crossing."}
+
+# checker: tests/verifier/check.py of OpenPhysics-Bench/physics-commons-tasks tasks/PC-000203, sha256 43d8eeba1dc864c8402236a43cc410c5736935a76f4651d26702431d4db90ef4

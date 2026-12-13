@@ -1,0 +1,6 @@
+method A (ODE shooting, r_max=100): s* = 1.2959705653036
+method A (ODE shooting, r_max=150): s* = 1.2959705653036
+determinant sign changes on [1.25,1.33]: [('1.295', '1.2975')]
+method B (Bessel matching, mpmath):   s* = 1.295970565303609487198623765273034454014
+sign of D just below/above root: 1.0 -1.0
+Z_crit = s*/alpha with alpha = 1/137.035999177: 177.59462132
